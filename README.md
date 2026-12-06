@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州扑克源码与永旺德州｜AKpoker、KKpoker 源码
+# 德州扑克源码与永旺德州｜AKpoker、KKpoker 源码|AK poker源码
 
 本仓库公开展示一套德州扑克项目的部分客户端、后端模块与真实产品截图，可用于评估 Cocos/JavaScript 客户端、Lua 后端、长牌、短牌、俱乐部、房间、保险和牌局记录等实现范围。仓库名称及原始截图涉及 AKpoker、KKpoker 与永旺德州源码。
 
