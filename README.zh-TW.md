@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州撲克原始碼與永旺德州專案資料｜AKpoker、KKpoker 選型參考
+# 德州撲克原始碼與永旺德州專案資料｜AKpoker、KKpoker 源码|AK poker源码
 
 本倉庫公開展示德州撲克專案的部分用戶端、後端模組與實際產品截圖，可用於評估 Cocos/JavaScript 用戶端、Lua 後端、長牌、短牌、俱樂部、房間、保險與牌局紀錄。倉庫名稱及原始截圖涉及 AKpoker、KKpoker 與永旺德州原始碼。
 
